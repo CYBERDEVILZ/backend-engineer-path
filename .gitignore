@@ -1,0 +1,6 @@
+book/book/
+book/theme/
+.DS_Store
+*.swp
+.idea/
+.vscode/
